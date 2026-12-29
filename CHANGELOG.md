@@ -2,6 +2,12 @@
 
 All notable changes to node-exec-path are documented here.
 
+## [1.2.8] - 2026-12-28
+
+### Fixed
+
+- Depends on semver 5.7.3, which fixes a ReDoS in range parsing (GHSA-rfgr-cjwv-66j6).
+
 ## [1.2.6] - 2026-11-22
 
 ### Fixed
