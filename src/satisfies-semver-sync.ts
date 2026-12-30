@@ -13,7 +13,7 @@ const NODE = isWindows ? 'node.exe' : 'node';
 const _require = typeof require !== 'undefined' && require !== global.require ? require : Module.createRequire(import.meta.url);
 const __dirname = path.dirname(typeof __filename !== 'undefined' && __filename !== global.__filename ? __filename : url.fileURLToPath(import.meta.url));
 // Worker MUST always load from dist/cjs/ for old Node compatibility (works from both cjs and esm)
-const processVersion = path.join(__dirname, '..', 'cjs', 'workers', 'processVersion.js');
+const processVersion = path.join(__dirname, '..', 'cjs', 'workers', 'process-version.js');
 
 export type satisfiesSemverSyncOptions = {
   env?: NodeJS.ProcessEnv;

@@ -1,2 +1,2 @@
-export type { satisfiesSemverSyncOptions } from './satisfiesSemverSync.ts';
-export { default as satisfiesSemverSync } from './satisfiesSemverSync.ts';
+export type { satisfiesSemverSyncOptions } from './satisfies-semver-sync.ts';
+export { default as satisfiesSemverSync } from './satisfies-semver-sync.ts';
